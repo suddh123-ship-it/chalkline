@@ -1,0 +1,6 @@
+{
+  "name": "Chalkline",
+  "description": "An interactive tutor script studio that breaks down the Azure Databricks & Spark masterclass—and any YouTube video—into conversational lessons, diagrams, notes, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
